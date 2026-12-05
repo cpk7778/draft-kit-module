@@ -17,27 +17,27 @@
       ]
     },
     "pglite": {
-      "version": "0.5.4.1",
+      "version": "0.5.4.2",
       "files": [
         {
-          "path": "pglite/0.5.4.1/pglite.wasm",
+          "path": "pglite/0.5.4.2/pglite.wasm",
           "sha256": "a20a37e2eb30553ae44f728001f0ead1b32cdcd53ab21f81fa2117b2947ef599",
           "size": 10087563
         },
         {
-          "path": "pglite/0.5.4.1/pglite.data",
+          "path": "pglite/0.5.4.2/pglite.data",
           "sha256": "e39943c245ec32c36ed89bd5000229c8f3874983db93b7081d949155aaefaebf",
           "size": 6293225
         },
         {
-          "path": "pglite/0.5.4.1/initdb.wasm",
+          "path": "pglite/0.5.4.2/initdb.wasm",
           "sha256": "aa134fde5c96733ff9ab9644f409d9337ae7b3f42a66914a4dad2beec03824df",
           "size": 395059
         },
         {
-          "path": "pglite/0.5.4.1/pglite.js",
-          "sha256": "9f8bfec8ff5a66d5e1674660cb8f2966387020bbb38fd64646a2268f1ee36393",
-          "size": 604204
+          "path": "pglite/0.5.4.2/pglite.js",
+          "sha256": "0ed95ed727df1de3b80379169901556e9b81fe034aff6cdd12b5cb464afe9b47",
+          "size": 605014
         }
       ]
     },

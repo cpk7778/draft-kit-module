@@ -7,7 +7,7 @@ GitHub Pages(`https://cpk7778.github.io/draft-kit-module/`)로 서비스하며, 
 | 모듈 | 버전 | 파일 | 라이선스 |
 |---|---|---|---|
 | coolprop | 6.6.0 | `coolprop/6.6.0/coolprop.js`, `coolprop.wasm` | MIT (CoolProp) |
-| pglite | 0.5.4.1 | `pglite/0.5.4.1/pglite.wasm`, `pglite.data`, `initdb.wasm`, `pglite.js` (0.5.4.1부터 앱이 PGlite JS도 여기서 받음 — 0.5.4는 옛 앱용으로 남겨 둠) | Apache-2.0 (PGlite) |
+| pglite | 0.5.4.2 | `pglite/0.5.4.2/pglite.wasm`, `pglite.data`, `initdb.wasm`, `pglite.js` (0.5.4.2부터 앱이 PGlite JS도 여기서 받음 — 0.5.4는 옛 앱용으로 남겨 둠) | Apache-2.0 (PGlite) |
 | hwp | 0.0.3 | `hwp/0.0.3/hwp.js` (hwp.js를 ESM 하나로 묶은 파일 — 한글 문서 읽기) | Apache-2.0 (hwp.js) |
 | ocr | 7.0.1 | `ocr/7.0.1/tesseract-worker.min.js`, `tesseract-core-simd-lstm.wasm.js`, `eng.traineddata.gz`, `kor.traineddata.gz` (7.0.0은 영어만 — 이미 받은 앱이 계속 읽도록 남겨 둠) | Apache-2.0 (tesseract.js · Tesseract · tessdata) |
 | connectors | 1.1.0 (protocol 2) | `connectors/1.1.0/draft-kit-connectors.exe` (1.0.0·protocol 1은 옛 파일로 남겨 둠) | 앱 코드 + 각 Rust 크레이트 라이선스(아래) |
