@@ -17,22 +17,27 @@
       ]
     },
     "pglite": {
-      "version": "0.5.4",
+      "version": "0.5.4.1",
       "files": [
         {
-          "path": "pglite/0.5.4/pglite.wasm",
+          "path": "pglite/0.5.4.1/pglite.wasm",
           "sha256": "a20a37e2eb30553ae44f728001f0ead1b32cdcd53ab21f81fa2117b2947ef599",
           "size": 10087563
         },
         {
-          "path": "pglite/0.5.4/pglite.data",
+          "path": "pglite/0.5.4.1/pglite.data",
           "sha256": "e39943c245ec32c36ed89bd5000229c8f3874983db93b7081d949155aaefaebf",
           "size": 6293225
         },
         {
-          "path": "pglite/0.5.4/initdb.wasm",
+          "path": "pglite/0.5.4.1/initdb.wasm",
           "sha256": "aa134fde5c96733ff9ab9644f409d9337ae7b3f42a66914a4dad2beec03824df",
           "size": 395059
+        },
+        {
+          "path": "pglite/0.5.4.1/pglite.js",
+          "sha256": "9f8bfec8ff5a66d5e1674660cb8f2966387020bbb38fd64646a2268f1ee36393",
+          "size": 604204
         }
       ]
     },
@@ -80,6 +85,16 @@
           "path": "tools/1.0.0/draft-kit-tools.exe",
           "sha256": "e081dd4ef5d34d6eaa1162c971975b79da1920897d5682d3ebcbfe9ece147978",
           "size": 1118208
+        }
+      ]
+    },
+    "hwp": {
+      "version": "0.0.3",
+      "files": [
+        {
+          "path": "hwp/0.0.3/hwp.js",
+          "sha256": "bfae034481c3e44c2e2b1c42dc8a40faf2dc9b8c8040864f361cd6ac85b820fc",
+          "size": 123139
         }
       ]
     }
