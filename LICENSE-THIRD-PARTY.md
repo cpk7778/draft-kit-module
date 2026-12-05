@@ -10,13 +10,20 @@ Apache License 2.0 — Copyright (c) ElectricSQL / PGlite contributors. https://
 The bundled `pglite.wasm`/`pglite.data` also contain PostgreSQL, distributed under the PostgreSQL License
 (https://www.postgresql.org/about/licence/).
 
-## draft-kit-connectors (connectors 1.0.0)
+## draft-kit-connectors (connectors 1.0.0 · 1.1.0)
 
 Windows x64 실행 파일 하나에 아래 구성요소가 정적으로 들어 있습니다. 각 라이선스는 해당 프로젝트를 따릅니다.
 
 - sqlx (MIT/Apache-2.0), tiberius (MIT/Apache-2.0), tokio (MIT), rustls (Apache-2.0/MIT/ISC)
 - async-opcua (MPL-2.0) — https://github.com/FreeOpcUa/async-opcua
 - rdkafka (MIT) / librdkafka (BSD-2-Clause) — https://github.com/confluentinc/librdkafka
+- (1.1.0부터) tokio-modbus (MIT/Apache-2.0), tokio-serial (MIT), serialport (MPL-2.0) — https://github.com/serialport/serialport-rs
+
+## draft-kit-tools (tools 1.0.0)
+
+Windows x64 실행 파일 하나에 아래 구성요소가 정적으로 들어 있습니다. 각 라이선스는 해당 프로젝트를 따릅니다.
+
+- calamine (MIT) — https://github.com/tafia/calamine, quick-xml (MIT), zip (MIT), zlib-rs (Zlib), chrono (MIT/Apache-2.0), tokio (MIT), serde_json (MIT/Apache-2.0)
 
 ## OCR (tesseract.js 7.0.0)
 
