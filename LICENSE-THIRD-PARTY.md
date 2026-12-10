@@ -14,7 +14,7 @@ The bundled `pglite.wasm`/`pglite.data` also contain PostgreSQL, distributed und
 
 Apache License 2.0 — Copyright (c) hahnlee. https://github.com/hahnlee/hwp.js
 
-## draft-kit-connectors (connectors 1.0.0 · 1.1.0)
+## draft-kit-connectors (connectors 1.0.0 · 1.1.0 · 1.2.0)
 
 Windows x64 실행 파일 하나에 아래 구성요소가 정적으로 들어 있습니다. 각 라이선스는 해당 프로젝트를 따릅니다.
 
