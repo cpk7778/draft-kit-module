@@ -10,6 +10,10 @@ Apache License 2.0 — Copyright (c) ElectricSQL / PGlite contributors. https://
 The bundled `pglite.wasm`/`pglite.data` also contain PostgreSQL, distributed under the PostgreSQL License
 (https://www.postgresql.org/about/licence/).
 
+## jsPDF (pdf 4.2.1)
+
+MIT License — Copyright (c) 2010-2025 James Hall (https://github.com/MrRio/jsPDF), (c) 2015-2025 yWorks GmbH. 함께 묶인 fflate(MIT, Arjun Barrett)·fast-png(MIT, Michaël Zasso)·@babel/runtime(MIT)도 MIT 라이선스다.
+
 ## hwp.js (hwp.js 0.0.3)
 
 Apache License 2.0 — Copyright (c) hahnlee. https://github.com/hahnlee/hwp.js

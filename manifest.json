@@ -88,6 +88,16 @@
         }
       ]
     },
+    "pdf": {
+      "version": "4.2.1",
+      "files": [
+        {
+          "path": "pdf/4.2.1/jspdf.js",
+          "sha256": "44ee9326502cf994ec73aa584a904a7351fde5d092e41ba574f4713e85f1cb87",
+          "size": 411986
+        }
+      ]
+    },
     "hwp": {
       "version": "0.0.3",
       "files": [
