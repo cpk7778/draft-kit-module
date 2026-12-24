@@ -42,13 +42,13 @@
       ]
     },
     "connectors": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "protocol": 3,
       "files": [
         {
-          "path": "connectors/1.2.0/draft-kit-connectors.exe",
-          "sha256": "7df726c88af27bad230915ab1551b02239143d4f039fcbcbc37debe24188e18f",
-          "size": 11658240
+          "path": "connectors/1.2.1/draft-kit-connectors.exe",
+          "sha256": "3bbde093bd9aa8f03ff20ff4ddb32322015241c1ebf8137607d8ae63959428af",
+          "size": 11536896
         }
       ]
     },
